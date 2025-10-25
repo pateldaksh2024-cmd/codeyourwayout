@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LearnCode - Editor</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+</head>
+<body>
+  <header class="glass-header">
+    <h1>💻 LearnCode Editor</h1>
+    <nav>
+      <a href="lessons.html">Lessons</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <main class="editor-container">
+    <aside class="lesson-info glass-card">
+      <h3 id="lessonTitle">Lesson</h3>
+      <p id="lessonDescription">Description</p>
+      <p><strong id="progressText">Q 1 / 10</strong></p>
+      <div class="points-box">Points: <span id="pointsValue">0</span></div>
+    </aside>
+
+    <section class="code-panel glass-card">
+      <h4 id="questionTitle">Question</h4>
+      <textarea id="codeInput" placeholder="Type your Python code here..."># Try print("Hello")</textarea>
+
+      <div class="editor-buttons">
+        <button id="runBtn" class="primary-btn">▶ Run Code</button>
+        <button id="hintBtn" class="secondary-btn">💡 Hint</button>
+        <button id="nextBtn" class="secondary-btn" disabled>Next Question ➡</button>
+      </div>
+
+      <pre id="output" class="output"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
